@@ -1,8 +1,11 @@
 #include "weather_view.h"
 
 #include <algorithm>
+
 #include <array>
+
 #include <cstdio>
+
 #include <cstring>
 
 extern const std::uint8_t chinese_font_start[] asm("_binary_chinese_font_bin_start");
