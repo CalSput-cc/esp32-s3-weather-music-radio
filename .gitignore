@@ -1,0 +1,10 @@
+/build/
+/sdkconfig
+/sdkconfig.old
+/managed_components/
+/.vscode/
+/.env
+*.log
+__pycache__/
+/main/display_image.rgb565
+/main/demo_music.pcm

@@ -1,0 +1,11 @@
+menu "Weather dashboard"
+
+config WEATHER_WIFI_SSID
+    string "2.4 GHz Wi-Fi SSID"
+    default ""
+
+config WEATHER_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+
+endmenu
