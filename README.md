@@ -75,3 +75,4 @@ python tools/generate_font.py FONT.otf
 - 项目源码采用 [MIT](LICENSE)。
 - 中文位图字库基于 Noto Sans CJK SC 生成，保留 [SIL Open Font License 1.1 和版权声明](licenses/OFL-Noto-CJK.txt)。
 - 天气数据来自 [Open-Meteo](https://open-meteo.com/)，IP 定位来自 [ipwho.is](https://ipwho.is/)。使用这些服务时适用各自的服务条款。
+。
